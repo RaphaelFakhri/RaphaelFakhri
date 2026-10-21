@@ -87,4 +87,4 @@ MSc in Computer Science, AUB.
 
 ### Contact
 
-[rfakhri100@gmail.com](mailto:rfakhri100@gmail.com) · [raphaelfakhri.com](https://raphaelfakhri.com)
+[fakhriraphael@gmail.com](mailto:fakhriraphael@gmail.com) · [raphaelfakhri.com](https://raphaelfakhri.com)
