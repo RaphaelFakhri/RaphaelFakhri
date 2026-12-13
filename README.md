@@ -1,3 +1,12 @@
+### For reviewers — 60 seconds
+
+| Check | Link | Verified |
+|---|---|---|
+| Merged external PRs (12 mo) | [saved search](https://github.com/pulls?q=is%3Apr+author%3ARaphaelFakhri+is%3Amerged+-user%3ARaphaelFakhri+-user%3Asuperintelligenceco) | **796 merged PRs across 644 repos** |
+| External PR reviews | [saved search](https://github.com/pulls?q=is%3Apr+reviewed-by%3ARaphaelFakhri+-user%3ARaphaelFakhri) | **35+ external reviews** (173 reviewed threads) |
+| Representative merges | below | Tailscale, LiveKit, Temporal, mediasoup, Supabase, Redis, Cloudflare |
+| MCP server fixes | below | 6 merged fixes in third-party MCP servers |
+
 Forward deployed engineer in Beirut. I build LLM agents and durable workflows, mostly in Python and C#, and I spend a fair amount of time in other people's codebases fixing what I run into.
 
 MSc in Computer Science, AUB.
@@ -10,7 +19,11 @@ MSc in Computer Science, AUB.
 
 ### Open source
 
-163 merged pull requests across 108 projects. A few highlights:
+796 merged pull requests across 644 projects in the last 12 months (verified: [all merged external PRs](https://github.com/pulls?q=is%3Apr+author%3ARaphaelFakhri+is%3Amerged+-user%3ARaphaelFakhri+-user%3Asuperintelligenceco)).
+
+Six merged fixes in MCP servers: [apollo-mcp-server#885](https://github.com/apollographql/apollo-mcp-server/pull/885), [docling-mcp#153](https://github.com/docling-project/docling-mcp/pull/153), [resend-mcp#249](https://github.com/resend/resend-mcp/pull/249), [dbt-mcp#944](https://github.com/dbt-labs/dbt-mcp/pull/944), [mcpc#456](https://github.com/apify/mcpc/pull/456), [appium-mcp#606](https://github.com/appium/appium-mcp/pull/606).
+
+A few highlights:
 
 - **[styled-components](https://github.com/styled-components/styled-components/pull/5841)** Keep `gridArea` and `lineClamp` numbers unitless in object styles
 - **[CopilotKit](https://github.com/CopilotKit/CopilotKit/pull/7861)** Keep tool-only assistant turns in `afterRequestMiddleware` messages
